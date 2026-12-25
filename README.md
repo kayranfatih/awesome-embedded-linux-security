@@ -278,6 +278,7 @@ Return-Oriented Programming (ROP) is an exploitation technique that chains toget
 - [SLSA](https://slsa.dev/) - Framework for measuring and improving software supply chain integrity.
 - [OpenVEX](https://github.com/openvex/spec) - Machine-readable format for expressing whether known vulnerabilities affect shipped products.
 - [diffoscope](https://diffoscope.org/) - Deep artifact comparison tool useful for reproducible builds and firmware diffing.
+- [What Zephyr, ESP-IDF, Yocto, Buildroot and OpenWrt Write Into an SBOM](https://cenitia.com/library/firmware-sbom-build-tools-measured) - Counts of the identifiers, suppliers, licenses, and dependency links in the SBOMs that Yocto, Buildroot, OpenWrt, and two RTOS toolchains produce by default.
 
 ## Vulnerability Management
 - [Linux Kernel CVE Process](https://docs.kernel.org/process/cve.html) - How the kernel CNA assigns CVEs to fixes in stable kernels.
